@@ -1,5 +1,5 @@
 name: structured-paper-notes
-version: 1.3.0
+version: 1.4.0
 entrypoint: ../SKILL.md
 bundle_root: ..
 description: >
@@ -59,3 +59,4 @@ runtime:
 
 changelog:
   - "1.2.0: 锚点支持 p<页>:L<行>、L<行>、line <行>，纯文本材料可按总行数校验；--out 兼容目录或文件名。"
+  - "1.4.0: 新增 resources/scripts/selfcheck.py 交付前自检，SKILL 增加最后一步自检，避免合同字段缺失或 status 谎报。"
